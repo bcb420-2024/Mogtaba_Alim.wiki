@@ -1,1 +1,7 @@
-The Journal for BCB420 for Mogtaba Alim
+# About
+
+***
+
+Hello! I'm Mogtaba, and I'm a fourth year student completing a double specialist in Bioinfomatics & Computational Biology as well as Computer Science. Over the past years my research has focused primarily on the development of machine learning models applied in the prognosis and diagnosis of cancer, as well as in treatment discovery. I'm currently focused on establishing models that predict cancer biomarkers based on medical imaging data. 
+
+If you want to chat me about anything, feel free to reach out at: [mogtaba.alim@mail.utoronto.ca](mogtaba.alim@mail.utoronto.ca)
