@@ -12,3 +12,4 @@ If you want to chat me about anything, feel free to reach out at: [mogtaba.alim@
 This section contains the pages of my journal, that document my progress and learning throughout the course. 
 
 1. [Account Setup](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/1.-Account-Setup)
+2. [Docker Update and Configuration](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/2.-Docker-Update-and-Configuration)
