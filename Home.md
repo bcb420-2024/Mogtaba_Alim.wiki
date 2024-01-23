@@ -13,4 +13,4 @@ This section contains the pages of my journal, that document my progress and lea
 
 1. [Account Setup](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/1.-Account-Setup)
 2. [Docker Update and Configuration](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/2.-Docker-Update-and-Configuration)
-3. [Homework1: R Intro with Docker] (https://github.com/bcb420-2024/Mogtaba_Alim/wiki/3.-Homework-1:-Basic-works-with-docker.)
+3. [Homework1: R Intro with Docker](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/3.-Homework-1:-Basic-works-with-docker.)
