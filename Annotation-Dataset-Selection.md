@@ -3,7 +3,7 @@
 
 # Duration
  * **Estimate**: 1.5 hours
- * **Actual**: 1 hour
+ * **Actual**: 2 hour
 
 # Work Done
 ## What sort of data is it? What sort of information does it offer us?
