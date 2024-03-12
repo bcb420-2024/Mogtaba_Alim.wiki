@@ -22,4 +22,8 @@ The purpose of this section is to provide a summary of the experiment as well as
 
 **Bonus** : I started exploring the visual mode for R Markdowns in R studio for the first time. This feature allows you to visualize the markdown in the format that it would be knitted in while also allowing you to edit and modify the markdown in this mode. This has been great because I can instantly visualize my changes and how they affect the final version. 
 
-## Introduction
+## Factor Selection and Model Complexity Issues
+
+
+
+
