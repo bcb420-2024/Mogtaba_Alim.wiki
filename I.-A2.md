@@ -20,4 +20,6 @@ To familiarize the readers of this part of the project with the previous work. I
 
 The purpose of this section is to provide a summary of the experiment as well as what we did in A1. It is also to relate the work done to what we intend to do in this experiment. I included figures and graphics that helped describe the data and the processing done in A1. 
 
+**Bonus** : I started exploring the visual mode for R Markdowns in R studio for the first time. This feature allows you to visualize the markdown in the format that it would be knitted in while also allowing you to edit and modify the markdown in this mode. This has been great because I can instantly visualize my changes and how they affect the final version. 
+
 ## Introduction
