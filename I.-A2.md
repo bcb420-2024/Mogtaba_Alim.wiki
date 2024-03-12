@@ -11,3 +11,13 @@
  * **Actual**: 
 
 # Work Done
+## Background
+To familiarize the readers of this part of the project with the previous work. I created a background section. This section introduced the study, the GEO experiment, the dataset. I divided this section into 4 parts: 
+* The Study
+* The Data
+* Data Filtering
+* Normalization. 
+
+The purpose of this section is to provide a summary of the experiment as well as what we did in A1. It is also to relate the work done to what we intend to do in this experiment. I included figures and graphics that helped describe the data and the processing done in A1. 
+
+## Introduction
