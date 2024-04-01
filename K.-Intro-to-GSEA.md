@@ -3,7 +3,7 @@
 
 # Duration
  * **Estimate**: 2 hours
- * **Actual**: 
+ * **Actual**: 1.5 hours
 
 # Work Done
 ## Application install
