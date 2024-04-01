@@ -21,3 +21,5 @@ This section contains the pages of my journal, that document my progress and lea
 8. [Homework3: Annotation Data Set Selection](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/H.-Annotation-Dataset-Selection)
 9. [Homework4: G:Profiler](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/I.-G:Profiler)
 10. [Assignment 2](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/J.-A2)
+11. [Homework5: Intro to GSEA](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/K.-Intro-to-GSEA)
+12. [Assignment 3](https://github.com/bcb420-2024/Mogtaba_Alim/wiki/L.-A3)
