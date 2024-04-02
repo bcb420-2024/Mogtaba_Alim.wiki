@@ -33,3 +33,21 @@ Firstly, it would recompile A1 and A2, everytime I compiled, this made trying to
 
 So instead I opted to go with the method that I had used in A2. 
 
+## Differential Expression Analysis
+
+For the differential expression analysis, we were doing unthresholded gene set analysis and so I used the GSEA software. For the gene set list, I used the geneset list for April 2024 from the Bader Lab, not only because it was the recommended geneset but because it was curated from multiple sources and is updated monthly. The gene set was the GO Biological Pathways gene set, with no PFOCR which is another gene source, and also no IEA, meaning no genes that were inferred from electronic annotations. 
+
+### Automating the process
+
+As part of the assignment to develop the intuitions and follow the guidelines that scientist usually follow when it comes to working with large data sets, we had an optional task which was the automation of the GSEA analysis. 
+
+I planned to automate the whole process this included downloading the required files, processing any files necassary, and then running the GSEA software. Furthermore, I wanted it to be so that any person who was using my repo could do the same with no added effort. 
+
+When it came to the first two steps which were downloading and processing the data needed to run GSEA, I was able to do it with not some minor difficulties. However, when it came to running GSEA I faced a few major issues
+
+Firstly, I was using my own docker container. This meant that it did not have GSEA pre-installed, which meant that I had to find a way to download the GSEA Jar into my docker container. This proved to be a rather difficult task because to download the GSEA Jar from the [GSEA Website](https://www.gsea-msigdb.org/gsea/index.jsp) you first needed to login. This meant that it was not possible for me to automatically download it from the website through R. 
+
+To bypass this I tried to put the GSEA package on a google drive, and then download it from the drive through R. However, that didn't work as well because it required authentication, even if the file was publicly available. My last option, was to upload the zipped file of the package onto my Github, and then download it and unzip it through R. That seemed to work, as Github allows you to download files from publicly available repositories. However, when I came to run GSEA using the bash script, I would get `PERMISSION DENIED` error, meaning that I wasn't able to run the bash script, even though the file was the exact same replicate of the package downloaded from GSEA's website. Upon further investigation, it appeared that when I uploaded the file onto github the permission of the file are cleared and so when downloaded once more they no longer have any of the original permissions, meaning that we would not be able to run the bash files. 
+
+Therefore, after all of this I opted to uploading the Jar file with the repo instead. Which seemed to work. 
+
