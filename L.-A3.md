@@ -51,3 +51,21 @@ To bypass this I tried to put the GSEA package on a google drive, and then downl
 
 Therefore, after all of this I opted to uploading the Jar file with the repo instead. Which seemed to work. 
 
+## Enrichement Mapping with Cytoscape
+
+### Issues with Using Cytoscape
+
+When using Cytoscape for this project, I encountered many errors, that hindered my progress significantly. 
+
+Firstly, when coming to add the specific applications from the app store in Cytoscape onto the application, the usual process is that if you open the app store website while the application is open in your desktop, you can automatically download new apps onto cytoscape. However, no matter what I did, the app store website would not recognize that my application was open, and would instead try to download the Jar file for the application to my desktop instead of onto the lab. This meant that I had to load in the applications onto to Cytoscape manually. 
+
+Secondly, when coming to annotate graphs using AutoAnnotate, the application would only allow me to annotate one of the networks in the application only. This meant that if I were to accidentally annotate the wrong network, or have the wrong network open when I annotated, then I would have no way of annotating my actual network that I wanted to annotate. This issue persisted with me and I couldn't find any tutorial or instructions in the manual to explain why this happened. In the end I found the solution to be, was to close and relaunch the application if I wanted to annotate another network. 
+
+## Finaly Analysis and Result Interpretation
+
+### Interesting Output
+
+I was quite surprised to see that my results for GSEA wwere quite different than my results for Over-Representation Analysis (ORA), even though I had ended up with relatively similar threshold cut-offs. 
+
+### Further Investigation
+
