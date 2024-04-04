@@ -5,7 +5,7 @@
 
 # Duration
  * **Estimate**: 30 hours
- * **Actual**: 
+ * **Actual**: 50 hours
 
 # Work Done
 ## Background
@@ -67,5 +67,9 @@ Secondly, when coming to annotate graphs using AutoAnnotate, the application wou
 
 I was quite surprised to see that my results for GSEA wwere quite different than my results for Over-Representation Analysis (ORA), even though I had ended up with relatively similar threshold cut-offs. 
 
-### Further Investigation
+### Dark Matter Analysis
+
+The reason I chose to go with the Dark Matter analysis related to the `SOCS1` gene. The `SOCS1` gene, the suppressor of cytokine signalling 1 gene, and it was found to be of very high correlation between the differential expression of the gene and the differential sensitivity to CDDP, where low expression of the gene would be an indicator of Cisplatin effectiveness.
+
+However, after conducting GSEA, I was shocked to see that `SOCS1` was not found in any of the top 20 most enriched pathways neither the positively or the negatively enriched. Therefore, I wanted to utilize the dark matter analysis to not only investigate the issue with `SOCS1` representation but also the representation of other significant genes.
 
